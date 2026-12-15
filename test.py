@@ -119,3 +119,4 @@ d = np.argmin(b) #0
 print("最大的品項:",a[c])
 
 print("最小的品項:",a[d])
+

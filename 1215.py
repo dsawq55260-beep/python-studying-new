@@ -91,3 +91,116 @@ import pandas as pd
 s = pd.read_csv("data.csv")
 
 print(s.isnull().sum())
+
+#11.
+import pandas as pd
+
+data = {
+
+    "name": ["Amy", "Bob", "Cathy"],
+
+    "age": [23, 25, 22],
+
+    "score": [88, 92, 79]
+
+}
+
+df = pd.DataFrame(data)
+
+print(df)
+
+
+#12.
+import pandas as pd
+
+data = [
+
+    ["Amy", 23, 88],
+
+    ["Bob", 25, 92],
+
+    ["Cathy", 22, 79]
+
+]
+
+df = pd.DataFrame(data, columns=["name", "age", "score"])
+
+print(df)
+
+1. pip install -r requirements.txt
+
+安裝套件（還原環境）
+
+
+2. pip install pandas C:\Users\student\Desktop\test\.venv\Scripts\pip install pandas
+（紅色路徑可更換自己的專案路徑）
+
+
+3.
+import pandas as pd
+
+s = pd.Series([10, 20, 30, 40])
+
+print(s)
+
+
+4.
+import pandas as pd
+
+s = pd.Series([10, 20, 30, 40], index=["a", "b", "c", "d"])
+
+print(s)
+
+
+5.
+import pandas as pd
+
+s = pd.Series({"Amy": 88, "Bob": 92, "Cathy": 79})#字典記得用大括號
+
+print(s)
+
+
+6.
+import pandas as pd
+
+a = pd.Series([10, 20],index=["A", "B"])
+
+print(a.to_dict())
+
+
+7.
+import pandas as pd
+
+s = pd.read_csv("data.csv")
+
+print(s)
+
+
+8.
+import pandas as pd
+
+s = pd.Series([10, 20, 30, 40])
+
+s.to_csv("test.csv")
+
+print("存檔完成")
+
+
+9.
+import pandas as pd
+
+s = pd.Series([10, 20, 30, 40])
+
+s.to_csv("test.csv", index=False)
+
+print("存檔完成")
+
+
+10.
+import pandas as pd
+
+s = pd.read_csv("data.csv")
+
+print(s.isnull().sum())
+
+
